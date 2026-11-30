@@ -103,4 +103,14 @@
         <item name="boxStrokeWidth">2dp</item>
     </style>
 
+    <style name="MaterialDialog_Rounded" parent="@style/ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="shapeAppearanceOverlay">@style/DialogCorner</item>
+
+    </style>
+
+    <style name="DialogCorner">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">@dimen/_16sdp</item>
+    </style>
+
 </resources>

@@ -5,6 +5,7 @@
     <string name="change_language">भाषा बदलां</string>
     <string name="apple">सफरचंद</string>
     <string name="submit_text">सादर करा</string>
+    <string name="no_internet_connection">कोणतेही इंटरनेट कनेक्शन उपलब्ध नाही</string>
 
 
 </resources>
