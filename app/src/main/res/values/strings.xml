@@ -226,6 +226,7 @@
     <string name="english" translatable="false">English</string>
     <string name="hindi" translatable="false">Hindi</string>
     <string name="marathi" translatable="false">Marathi</string>
+    <string name="str_language_desc">Kotlin is a modern, concise, and powerful programming language developed by JetBrains. It is officially supported by Google for Android app development. Kotlin is fully interoperable with Java and helps developers write clean, safe, and efficient code. It supports object-oriented and functional programming.</string>
 
 
 </resources>
