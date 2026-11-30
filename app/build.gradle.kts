@@ -54,6 +54,7 @@ dependencies {
 
     implementation(libs.firebase.firestore)
     val nav_version = "2.10.2"
+    val lifecycle_version = "2.11.1"
 
     implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.core.ktx)
@@ -80,6 +81,7 @@ dependencies {
 
     implementation ("androidx.navigation:navigation-fragment-ktx:2.3.5")
     implementation ("androidx.navigation:navigation-ui-ktx:2.3.5")
+    implementation("androidx.lifecycle:lifecycle-runtime-ktx:${lifecycle_version}")
 
     implementation("androidx.media3:media3-exoplayer:1.5.1")
     implementation("androidx.media3:media3-exoplayer-dash:1.5.1")
@@ -103,5 +105,7 @@ dependencies {
     //room
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
+
+    implementation("androidx.datastore:datastore-preferences:1.3.0")
 
 }

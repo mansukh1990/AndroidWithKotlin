@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AndroidWithKotlin</string>
+    <string name="welcome_text">सेल्सियस लॉजिस्टिक्स में आपका स्वागत है</string>
+    <string name="change_language">भाषा बदलें</string>
+    <string name="apple">सेब</string>
+    <string name="submit_text">जमा करना</string>
+
+</resources>

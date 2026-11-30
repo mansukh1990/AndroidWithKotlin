@@ -333,8 +333,7 @@
         <activity
             android:name=".AndroidWithKotlin.firebase.firebasepdf.FirebasePdfActivity"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize">
-        </activity>
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".AndroidWithKotlin.firebase.firebasepdf.AllPdfActivity"
             android:exported="false"
@@ -346,6 +345,10 @@
         <activity
             android:name=".AndroidWithKotlin.Roomdatabase.RoomDatabaseMainActivity"
             android:exported="true"
+            android:windowSoftInputMode="adjustResize|adjustPan"></activity>
+        <activity
+            android:name=".AndroidWithKotlin.MultiLanguages.MultiLanguagesActivity"
+            android:exported="true"
             android:windowSoftInputMode="adjustResize|adjustPan">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -353,6 +356,10 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".AndroidWithKotlin.MultiLanguages.LanguageDetailActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

@@ -217,6 +217,14 @@
     <string name="person_city">Person City</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="welcome_text">Welcome to Celcius Logistics</string>
+    <string name="change_language">Change Language</string>
+    <string name="submit_text">Submit</string>
+    <string name="apple">Apple</string>
+
+    <string name="english" translatable="false">English</string>
+    <string name="hindi" translatable="false">Hindi</string>
+    <string name="marathi" translatable="false">Marathi</string>
 
 
 </resources>
