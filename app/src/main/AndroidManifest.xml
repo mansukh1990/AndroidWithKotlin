@@ -362,15 +362,18 @@
         <activity
             android:name=".AndroidWithKotlin.RecyclerView.NestedRecyclerView.NestedRecyclerViewActivity"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"></activity>
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".AndroidWithKotlin.RecyclerView.ExpandableNestedRecyclerView.ExpandableNestedRecyclerViewActivity"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize">
-
-        </activity>
+            android:windowSoftInputMode="adjustResize"></activity>
         <activity
             android:name=".AndroidWithKotlin.RecyclerView.MutliViewTypeRecyclerView.MultiViewTypeRecyclerViewActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize">
+        </activity>
+        <activity
+            android:name=".AndroidWithKotlin.RecyclerView.NestedMultiViewTypeRecyclerView.NestedMultiViewTypeRecyclerViewActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
