@@ -273,8 +273,7 @@
             android:exported="false" />
         <activity
             android:name=".MainActivity"
-            android:exported="false">
-        </activity>
+            android:exported="false"></activity>
 
         <service
             android:name=".AndroidWithKotlin.firebase.FirebaseMessageService"
@@ -347,19 +346,23 @@
         <activity
             android:name=".AndroidWithKotlin.Roomdatabase.RoomDatabaseMainActivity"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize|adjustPan"></activity>
+            android:windowSoftInputMode="adjustResize|adjustPan" />
         <activity
             android:name=".AndroidWithKotlin.MultiLanguages.MultiLanguagesActivity"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize|adjustPan"></activity>
+            android:windowSoftInputMode="adjustResize|adjustPan" />
         <activity
             android:name=".AndroidWithKotlin.MultiLanguages.LanguageDetailActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".AndroidWithKotlin.RecyclerView.SearchViewRecyclerView.SearchViewRecyclerViewActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize|adjustPan"></activity>
+        <activity
+            android:name=".AndroidWithKotlin.RecyclerView.NestedRecyclerView.NestedRecyclerViewActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize|adjustPan">
+            android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
