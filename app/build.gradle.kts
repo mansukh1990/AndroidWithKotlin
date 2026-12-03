@@ -8,6 +8,7 @@ plugins {
     alias(libs.plugins.ksp.android)
     alias(libs.plugins.kotlin.parcelize)
     id("com.google.gms.google-services")
+    id("com.google.dagger.hilt.android")
     kotlin("plugin.serialization") version "2.0.21"
 }
 
@@ -36,6 +37,7 @@ android {
     }
     buildFeatures {
         viewBinding = true
+        dataBinding = true
     }
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
@@ -105,6 +107,15 @@ dependencies {
     //room
     implementation(libs.androidx.room.ktx)
     ksp(libs.androidx.room.compiler)
+
+    implementation("com.google.dagger:hilt-android:2.57.1")
+    ksp("com.google.dagger:hilt-android-compiler:2.57.1")
+
+
+    implementation("com.squareup.retrofit2:retrofit:2.9.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+    implementation("com.squareup.okhttp3:okhttp:4.10.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:4.10.0")
 
     implementation("androidx.datastore:datastore-preferences:1.3.0")
 
