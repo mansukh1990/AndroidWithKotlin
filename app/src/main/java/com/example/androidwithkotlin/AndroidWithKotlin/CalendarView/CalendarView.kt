@@ -8,6 +8,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.example.androidwithkotlin.R
 import com.example.androidwithkotlin.databinding.ActivityCalendarViewBinding
+import java.util.Calendar
 
 class CalendarView : AppCompatActivity() {
 
@@ -17,8 +18,7 @@ class CalendarView : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         binding = ActivityCalendarViewBinding.inflate(layoutInflater)
-        val view = binding.root
-        setContentView(view)
+        setContentView(binding.root)
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
             val systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
@@ -28,8 +28,16 @@ class CalendarView : AppCompatActivity() {
     }
 
     private fun setupCalendar() {
+        val calendar = Calendar.getInstance()
+        val currentDay = calendar.get(Calendar.DAY_OF_MONTH)
+        val currentMonth = calendar.get(Calendar.MONTH) + 1
+        val currentYear = calendar.get(Calendar.YEAR)
+
+        val initialDate = "$currentDay/$currentMonth/$currentYear"
+        binding.textView.text = initialDate
+
         binding.calendarView.setOnDateChangeListener { _, year, month, dayOfMonth ->
-            val date = "" + dayOfMonth + "/" + (month + 1) + "/" + year
+            val date = "$dayOfMonth/${month + 1}/$year"
             binding.textView.text = date
             Toast.makeText(this, "Selected Date is : $date", Toast.LENGTH_SHORT).show()
 
