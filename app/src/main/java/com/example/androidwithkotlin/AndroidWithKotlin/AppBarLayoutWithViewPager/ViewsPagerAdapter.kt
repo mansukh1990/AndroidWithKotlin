@@ -1,27 +1,28 @@
-@file:Suppress("DEPRECATION")
-
 package com.example.androidwithkotlin.AndroidWithKotlin.AppBarLayoutWithViewPager
 
 import androidx.fragment.app.Fragment
+import androidx.fragment.app.FragmentActivity
 import androidx.fragment.app.FragmentManager
-import androidx.fragment.app.FragmentPagerAdapter
+import androidx.lifecycle.Lifecycle
+import androidx.viewpager2.adapter.FragmentStateAdapter
 
-class ViewsPagerAdapter(fm: FragmentManager, private var tabCount: Int) : FragmentPagerAdapter(fm) {
+class ViewsPagerAdapter : FragmentStateAdapter {
 
-    override fun getCount(): Int {
-        return tabCount
+    private val fragmentList = ArrayList<Fragment>()
+    private val titleList = ArrayList<String>()
+
+    constructor(fragmentActivity: FragmentActivity) : super(fragmentActivity)
+    constructor(fragment: Fragment) : super(fragment)
+    constructor(fragmentManager: FragmentManager, lifecycle: Lifecycle) : super(fragmentManager, lifecycle)
+
+    override fun getItemCount(): Int = fragmentList.size
+
+    override fun createFragment(position: Int): Fragment = fragmentList[position]
+
+    fun addFragment(fragment: Fragment, title: String = "") {
+        fragmentList.add(fragment)
+        titleList.add(title)
     }
 
-    override fun getItem(position: Int): Fragment {
-        return when (position) {
-            0 -> GalleryFragment()
-            1 -> AudioFragment()
-            2 -> VideoFragment()
-            else -> GalleryFragment()
-        }
-    }
-
-    override fun getPageTitle(position: Int): CharSequence {
-        return "Tab " + (position + 1)
-    }
+    fun getPageTitle(position: Int): String = titleList.getOrNull(position) ?: ""
 }

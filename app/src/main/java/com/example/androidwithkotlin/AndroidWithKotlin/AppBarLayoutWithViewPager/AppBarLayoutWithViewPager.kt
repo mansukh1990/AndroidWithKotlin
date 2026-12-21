@@ -2,39 +2,38 @@ package com.example.androidwithkotlin.AndroidWithKotlin.AppBarLayoutWithViewPage
 
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.example.androidwithkotlin.R
 import com.example.androidwithkotlin.databinding.ActivityAppBarLayoutWithViewPagerBinding
+import com.google.android.material.tabs.TabLayoutMediator
 
 class AppBarLayoutWithViewPager : AppCompatActivity() {
 
     private lateinit var binding: ActivityAppBarLayoutWithViewPagerBinding
+    private lateinit var adapter: ViewsPagerAdapter
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityAppBarLayoutWithViewPagerBinding.inflate(layoutInflater)
-        val view = binding.root
-        setContentView(view)
+        setContentView(binding.root)
 
         setSupportActionBar(binding.toolbar)
 
-        setupTabLayout()
         setupViewPager()
-
-        binding.tabLayout.setupWithViewPager(binding.viewPager)
+        setupTabLayout()
     }
 
     private fun setupViewPager() {
-        binding.viewPager.apply {
-            adapter = ViewsPagerAdapter(supportFragmentManager, binding.tabLayout.tabCount)
+        adapter = ViewsPagerAdapter(this).apply {
+            addFragment(GalleryFragment(), "Gallery")
+            addFragment(AudioFragment(), "Audio")
+            addFragment(VideoFragment(), "Video")
+            addFragment(GalleryFragment(), "Gallery")
         }
+        binding.viewPager.adapter = adapter
     }
 
     private fun setupTabLayout() {
-        binding.tabLayout.apply {
-            addTab(this.newTab().setText(getString(R.string.gallery)))
-            addTab(this.newTab().setText(getString(R.string.audio_playlist)))
-            addTab(this.newTab().setText(getString(R.string.video_playlist)))
-            addTab(this.newTab().setText("Video view"))
-        }
+        TabLayoutMediator(binding.tabLayout, binding.viewPager) { tab, position ->
+            tab.text = adapter.getPageTitle(position)
+        }.attach()
     }
 }

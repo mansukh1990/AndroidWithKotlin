@@ -62,13 +62,20 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.TabLayoutWithAppBarLayoutWithViewPager.TabLayoutWithAppBarLayoutWithViewPager"
-            android:exported="false" />
+            android:exported="true">
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.TabLayoutWithViewPager2.TabLayoutWithViewPager2"
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.AppBarLayoutWithViewPager.AppBarLayoutWithViewPager"
-            android:exported="false" />
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".TAndroidWithKotlin.abLayoutWithViewPager.TabLayoutWithViewPager"
             android:exported="false" />
@@ -166,12 +173,7 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.AdapterViewFlipper.AdapterViewFlipper"
-            android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
+            android:exported="false">
         </activity>
         <activity
             android:name=".AndroidWithKotlin.ViewAnimator.ViewAnimator"
