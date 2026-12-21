@@ -70,11 +70,7 @@
         <activity
             android:name=".AndroidWithKotlin.AppBarLayoutWithViewPager.AppBarLayoutWithViewPager"
             android:exported="true" >
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
 
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".TAndroidWithKotlin.abLayoutWithViewPager.TabLayoutWithViewPager"
@@ -237,7 +233,14 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.AutoCompleteTextview.AutoCompleteTextview"
-            android:exported="false" />
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize|adjustPan">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.Space.Space"
             android:exported="false" />
