@@ -193,15 +193,16 @@
         <activity
             android:name=".AndroidWithKotlin.ChronoMeter.ChronoMeter"
             android:exported="true" >
+        </activity>
+        <activity
+            android:name=".AndroidWithKotlin.DatePicker.DatePicker"
+            android:exported="true" >
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".AndroidWithKotlin.DatePicker.DatePicker"
-            android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.TimePicker.TimePicker"
             android:exported="false" />
