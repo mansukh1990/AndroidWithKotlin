@@ -218,11 +218,6 @@
         <activity
             android:name=".AndroidWithKotlin.CalendarView.CalendarView"
             android:exported="true" >
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".AndroidWithKotlin.NestedScrollView.NestedScrollView"
@@ -276,7 +271,13 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.checkbox.CheckBox"
-            android:exported="false" />
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.ToggleButton.ToggleButton"
             android:exported="false" />
