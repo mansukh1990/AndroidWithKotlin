@@ -33,6 +33,4 @@ abstract class BaseRecyclerviewAdapter<T, VB : ViewDataBinding>(private var item
 
     override fun getItemCount(): Int = items.size
 
-
-
 }

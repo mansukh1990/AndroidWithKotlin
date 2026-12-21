@@ -47,7 +47,7 @@ class CustomAdapter internal constructor(
         return convertView
     }
 
-    inner class ViewHolder {
+    class ViewHolder {
         internal var imageView: ImageView? = null
         internal var textView: TextView? = null
     }

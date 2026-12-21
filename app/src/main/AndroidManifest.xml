@@ -166,7 +166,13 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.AdapterViewFlipper.AdapterViewFlipper"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.ViewAnimator.ViewAnimator"
             android:exported="false" />
@@ -382,13 +388,9 @@
             android:windowSoftInputMode="adjustResize|adjustPan" />
         <activity
             android:name=".baseModel.ui.activity.BaseMainActivity"
-            android:exported="true"
+            android:exported="false"
             android:windowSoftInputMode="adjustResize">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
 
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".baseModel.ui.activity.OneActivity"

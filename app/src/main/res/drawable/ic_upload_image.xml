@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+    <!-- Frame / Box -->
+    <path
+        android:strokeColor="#8692F7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 30,35 L 30,68 C 30,70 32,72 34,72 L 40,72 L 36,80 L 46,72 L 72,72 C 74,72 76,70 76,68 L 76,55" />
+    <path
+        android:strokeColor="#8692F7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 50,35 L 34,35 C 32,35 30,37 30,39" />
+    <!-- Sun -->
+    <path
+        android:strokeColor="#8692F7"
+        android:strokeWidth="3.5"
+        android:pathData="M 38,44 A 3,3 0 1,1 38,44.01" />
+    <!-- Mountain -->
+    <path
+        android:strokeColor="#8692F7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 35,66 L 48,50 L 58,62 L 64,55 L 72,66" />
+    <!-- Circle with Arrow at top right -->
+    <path
+        android:strokeColor="#8692F7"
+        android:strokeWidth="3.5"
+        android:pathData="M 68,36 A 14,14 0 1,1 68,36.01" />
+    <!-- Upload Arrow inside Circle -->
+    <path
+        android:strokeColor="#8692F7"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 68,43 L 68,29 M 62,34 L 68,28 L 74,34" />
+</vector>
