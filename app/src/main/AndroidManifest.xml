@@ -125,11 +125,7 @@
         <activity
             android:name=".AndroidWithKotlin.Chip.ChipWithHorizontalScrollView.ChipWithHorizontalScrollView"
             android:exported="true" >
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
 
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".AndroidWithKotlin.Chip.ChipInput.ChipInput"
@@ -196,7 +192,13 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.ChronoMeter.ChronoMeter"
-            android:exported="false" />
+            android:exported="true" >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.DatePicker.DatePicker"
             android:exported="false" />

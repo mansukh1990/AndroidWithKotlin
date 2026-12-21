@@ -14,15 +14,14 @@ class ChronoMeter : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityChronoMeterBinding.inflate(layoutInflater)
-        val view = binding.root
-        setContentView(view)
+        setContentView(binding.root)
 
-        setupChronoMeter()
+        setupChronosMeter()
 
 
     }
 
-    private fun setupChronoMeter() {
+    private fun setupChronosMeter() {
         binding.btnStart.setOnClickListener(object : View.OnClickListener {
 
             var isPlaying = false
