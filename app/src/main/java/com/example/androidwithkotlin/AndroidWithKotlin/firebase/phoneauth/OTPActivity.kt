@@ -133,7 +133,7 @@ class OTPActivity : AppCompatActivity() {
                 binding.verifyOTPBtn.isEnabled = true
 
                 if (task.isSuccessful) {
-                    Toast.makeText(this, "Authentication Successful", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(this, "Authentication Successfully", Toast.LENGTH_SHORT).show()
                     sendToMain()
                 } else {
                     Log.e("PhoneAuth", "signInWithPhoneAuthCredential failed", task.exception)

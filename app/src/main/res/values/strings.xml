@@ -1,20 +1,20 @@
 <resources>
     <string name="app_name" translatable="false">AndroidWithKotlin</string>
-    <string name="no_internet_connection">No internet connection available</string>
-    <string name="radio_button">RadioButton</string>
-    <string name="male">Male</string>
-    <string name="female">Female</string>
-    <string name="pre_msg">CheckedTextView is</string>
-    <string name="checked">checked</string>
-    <string name="unchecked">unchecked</string>
-    <string name="checkedTextView">CheckedTextView</string>
-    <string name="selected_item">Selected item:</string>
-    <string name="off">OFF</string>
-    <string name="on">ON</string>
+    <string name="no_internet_connection" translatable="false">No internet connection available</string>
+    <string name="radio_button" translatable="false">RadioButton</string>
+    <string name="male" translatable="false">Male</string>
+    <string name="female" translatable="false">Female</string>
+    <string name="pre_msg" translatable="false">CheckedTextView is</string>
+    <string name="checked" translatable="false">checked</string>
+    <string name="unchecked" translatable="false">unchecked</string>
+    <string name="checkedTextView" translatable="false">CheckedTextView</string>
+    <string name="selected_item" translatable="false">Selected item:</string>
+    <string name="off" translatable="false">OFF</string>
+    <string name="on" translatable="false">ON</string>
 
-    <string name="hint">Please type Something…</string>
-    <string name="submit">Submit</string>
-    <string name="entered_text">Entered Text:</string>
+    <string name="hint" translatable="false">Please type Something…</string>
+    <string name="submit" translatable="false">Submit</string>
+    <string name="entered_text" translatable="false">Entered Text:</string>
 
     <string-array name="countries_array">
         <item>India</item>
@@ -27,17 +27,17 @@
         <item>Antarctica</item>
     </string-array>
 
-    <string name="this_is_imageview">This is imageview</string>
-    <string name="change_image">Change Image</string>
+    <string name="this_is_imageview" translatable="false">This is imageview</string>
+    <string name="change_image" translatable="false">Change Image</string>
 
-    <string name="play">Play</string>
-    <string name="pause">Pause</string>
-    <string name="download_completed">Download completed!</string>
-    <string name="paused">Paused…</string>
-    <string name="playing">Playing…</string>
-    <string name="site_url">https://tutorialwing.com</string>
-    <string name="no_image">No Image</string>
-    <string name="nested_scroll_text">Tutorialwing.com presents tutorial on NestedScrollView!
+    <string name="play" translatable="false">Play</string>
+    <string name="pause" translatable="false">Pause</string>
+    <string name="download_completed" translatable="false">Download completed!</string>
+    <string name="paused" translatable="false">Paused…</string>
+    <string name="playing" translatable="false">Playing…</string>
+    <string name="site_url" translatable="false">https://tutorialwing.com</string>
+    <string name="no_image" translatable="false">No Image</string>
+    <string name="nested_scroll_text" translatable="false">Tutorialwing.com presents tutorial on NestedScrollView!
         NestedScrollView is just like ScrollView, but it supports acting as both a nested
         scrolling parent and child on both new and old versions of Android. Nested scrolling
         is enabled by default. NestedScrollView is used when there is need for scrolling inside
@@ -45,20 +45,20 @@
         unable to decide which view to scroll. This is where NestedScrollView comes into role.
     </string>
 
-    <string name="tutorial_by">Tutorial By Tutorialwing.com</string>
-    <string name="first_fragment">First Fragment</string>
-    <string name="second_fragment">Second Fragment</string>
-    <string name="third_fragment">Third Fragment</string>
-    <string name="first_fragment_label">First Fragment</string>
-    <string name="second_fragment_label">Second Fragment</string>
-    <string name="next">Next</string>
-    <string name="previous">Previous</string>
-    <string name="presented_by">Presented by Tutorialwing.com</string>
-    <string name="profile">Profile</string>
-    <string name="recent">Recent</string>
-    <string name="home">Home</string>
+    <string name="tutorial_by" translatable="false">Tutorial By Tutorialwing.com</string>
+    <string name="first_fragment" translatable="false">First Fragment</string>
+    <string name="second_fragment" translatable="false">Second Fragment</string>
+    <string name="third_fragment" translatable="false">Third Fragment</string>
+    <string name="first_fragment_label" translatable="false">First Fragment</string>
+    <string name="second_fragment_label" translatable="false">Second Fragment</string>
+    <string name="next" translatable="false">Next</string>
+    <string name="previous" translatable="false">Previous</string>
+    <string name="presented_by" translatable="false">Presented by Tutorialwing.com</string>
+    <string name="profile" translatable="false">Profile</string>
+    <string name="recent" translatable="false">Recent</string>
+    <string name="home" translatable="false">Home</string>
 
-    <string name="lorem_ipsum">
+    <string name="lorem_ipsum" translatable="false">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
         volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
         dui nec risus. Maecenas non sodales nisi, vel dictum dolor. Class aptent taciti sociosqu ad
@@ -94,140 +94,140 @@
         libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
         vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
     </string>
-    <string name="selected_time">The Selected time is : </string>
-    <string name="stop">Stop</string>
-    <string name="start">Start</string>
-    <string name="playying">playing…</string>
-    <string name="stopped">Stopped…</string>
-    <string name="prev">Previous</string>
-    <string name="item_post_1">Text at position 1</string>
-    <string name="item_post_2">Button at position 2</string>
-    <string name="item_post_4">Text at position 4</string>
-    <string name="flipping_started">Flipping Started…</string>
-    <string name="flipping_stopped">Flipping Stopped…</string>
-    <string name="hide">HIDE</string>
-    <string name="show">SHOW</string>
-    <string name="sub_view">This view is inflated by ViewStub by calling either inflate() or setVisibility(true) method</string>
-    <string name="message">Click on Floating Action Button</string>
-    <string name="email">Email</string>
-    <string name="permission_required">Camera permission required to run application.</string>
-    <string name="take_photo">TAKE PHOTO</string>
-    <string name="permissions_required">Permission Required</string>
-    <string name="permission_message">You must grant permission to access camera and external storage to run this application.</string>
-    <string name="permission_warning">All permissions are required.</string>
-    <string name="yes">Yes</string>
-    <string name="username">Enter Username</string>
-    <string name="password">Enter Password</string>
+    <string name="selected_time" translatable="false">The Selected time is : </string>
+    <string name="stop" translatable="false">Stop</string>
+    <string name="start" translatable="false">Start</string>
+    <string name="playying" translatable="false">playing…</string>
+    <string name="stopped" translatable="false">Stopped…</string>
+    <string name="prev" translatable="false">Previous</string>
+    <string name="item_post_1" translatable="false">Text at position 1</string>
+    <string name="item_post_2" translatable="false">Button at position 2</string>
+    <string name="item_post_4" translatable="false">Text at position 4</string>
+    <string name="flipping_started" translatable="false">Flipping Started…</string>
+    <string name="flipping_stopped" translatable="false">Flipping Stopped…</string>
+    <string name="hide" translatable="false">HIDE</string>
+    <string name="show" translatable="false">SHOW</string>
+    <string name="sub_view" translatable="false">This view is inflated by ViewStub by calling either inflate() or setVisibility(true) method</string>
+    <string name="message" translatable="false">Click on Floating Action Button</string>
+    <string name="email" translatable="false">Email</string>
+    <string name="permission_required" translatable="false">Camera permission required to run application.</string>
+    <string name="take_photo" translatable="false">TAKE PHOTO</string>
+    <string name="permissions_required" translatable="false">Permission Required</string>
+    <string name="permission_message" translatable="false">You must grant permission to access camera and external storage to run this application.</string>
+    <string name="permission_warning" translatable="false">All permissions are required.</string>
+    <string name="yes" translatable="false">Yes</string>
+    <string name="username" translatable="false">Enter Username</string>
+    <string name="password" translatable="false">Enter Password</string>
 
     <dimen name="img_width">50dp</dimen>
     <dimen name="img_height">50dp</dimen>
     <dimen name="txv_padding">16dp</dimen>
     <dimen name="padding_default">10dp</dimen>
 
-    <string name="actions">Actions</string>
-    <string name="add_alarm">Add Alarm</string>
-    <string name="add_person">Add Person</string>
+    <string name="actions" translatable="false">Actions</string>
+    <string name="add_alarm" translatable="false">Add Alarm</string>
+    <string name="add_person" translatable="false">Add Person</string>
 
-    <string name="india">India</string>
-    <string name="biking">Biking</string>
-    <string name="aeroplane">Aeroplane</string>
-    <string name="mobile">Mobile</string>
+    <string name="india" translatable="false">India</string>
+    <string name="biking" translatable="false">Biking</string>
+    <string name="aeroplane" translatable="false">Aeroplane</string>
+    <string name="mobile" translatable="false">Mobile</string>
 
-    <string name="choose_amenities">Choose Amenities</string>
-    <string name="elevator">Elevator</string>
-    <string name="washer_dryer">Washer / Dryer</string>
-    <string name="fireplace">Fireplace</string>
-    <string name="wheelchair_access">Wheelchair Access</string>
-    <string name="dogs_ok">Dogs OK</string>
+    <string name="choose_amenities" translatable="false">Choose Amenities</string>
+    <string name="elevator" translatable="false">Elevator</string>
+    <string name="washer_dryer" translatable="false">Washer / Dryer</string>
+    <string name="fireplace" translatable="false">Fireplace</string>
+    <string name="wheelchair_access" translatable="false">Wheelchair Access</string>
+    <string name="dogs_ok" translatable="false">Dogs OK</string>
 
-    <string name="select_type">Select type</string>
-    <string name="extra_soft">Extra Soft</string>
-    <string name="soft">Soft</string>
-    <string name="medium">Medium</string>
-    <string name="hard">Hard</string>
-    <string name="extra_hard">Extra Hard</string>
+    <string name="select_type" translatable="false">Select type</string>
+    <string name="extra_soft" translatable="false">Extra Soft</string>
+    <string name="soft" translatable="false">Soft</string>
+    <string name="medium" translatable="false">Medium</string>
+    <string name="hard" translatable="false">Hard</string>
+    <string name="extra_hard" translatable="false">Extra Hard</string>
 
-    <string name="choose_action">Choose Action</string>
-    <string name="add_item">Add Item</string>
-    <string name="edit_item">Edit Item</string>
-    <string name="delete_item">Delete Item</string>
-    <string name="no_match">No match found</string>
-    <string name="animal_image_description">Animal Image Description</string>
-    <string name="hero_image_description">Hero Image Description</string>
-    <string name="actress_image_description">Actress Image Description</string>
-    <string name="flower_image_description">Flower Image Description</string>
-    <string name="scrolled_content">This content is scrolled with appBarLayout scroll.</string>
-    <string name="scrollable_content">This text will be visible even after scroll up.</string>
-    <string name="selected_tab">Selected tab: %1$s</string>
+    <string name="choose_action" translatable="false">Choose Action</string>
+    <string name="add_item" translatable="false">Add Item</string>
+    <string name="edit_item" translatable="false">Edit Item</string>
+    <string name="delete_item" translatable="false">Delete Item</string>
+    <string name="no_match" translatable="false">No match found</string>
+    <string name="animal_image_description" translatable="false">Animal Image Description</string>
+    <string name="hero_image_description" translatable="false">Hero Image Description</string>
+    <string name="actress_image_description" translatable="false">Actress Image Description</string>
+    <string name="flower_image_description" translatable="false">Flower Image Description</string>
+    <string name="scrolled_content" translatable="false">This content is scrolled with appBarLayout scroll.</string>
+    <string name="scrollable_content" translatable="false">This text will be visible even after scroll up.</string>
+    <string name="selected_tab" translatable="false">Selected tab: %1$s</string>
 
-    <string name="video_playlist">Video Playlist</string>
-    <string name="audio_playlist">Audio Playlist</string>
-    <string name="homepage">Homepage</string>
-    <string name="gallery">Gallery</string>
-    <string name="music_fragment">Music Fragment</string>
-    <string name="movie_fragment">Movie Fragment</string>
+    <string name="video_playlist" translatable="false">Video Playlist</string>
+    <string name="audio_playlist" translatable="false">Audio Playlist</string>
+    <string name="homepage" translatable="false">Homepage</string>
+    <string name="gallery" translatable="false">Gallery</string>
+    <string name="music_fragment" translatable="false">Music Fragment</string>
+    <string name="movie_fragment" translatable="false">Movie Fragment</string>
 
-    <string name="floating_action_button">Floating Action Button</string>
+    <string name="floating_action_button" translatable="false">Floating Action Button</string>
 
-    <string name="menu_home">Home</string>
-    <string name="menu_gallery">Gallery</string>
-    <string name="menu_slideshow">Slideshow</string>
-    <string name="slideshow">Slide Show</string>
-    <string name="gallery_ui">Gallery UI selected!</string>
-    <string name="home_ui">Home UI selected!</string>
-    <string name="slideshow_ui">SlideShow UI selected!</string>
+    <string name="menu_home" translatable="false">Home</string>
+    <string name="menu_gallery" translatable="false">Gallery</string>
+    <string name="menu_slideshow" translatable="false">Slideshow</string>
+    <string name="slideshow" translatable="false">Slide Show</string>
+    <string name="gallery_ui" translatable="false">Gallery UI selected!</string>
+    <string name="home_ui" translatable="false">Home UI selected!</string>
+    <string name="slideshow_ui" translatable="false">SlideShow UI selected!</string>
 
-    <string name="wishlist">Wishlist</string>
-    <string name="profile_ui">Profile UI Selected!</string>
-    <string name="wishlist_ui">Wishlist UI selected!</string>
+    <string name="wishlist" translatable="false">Wishlist</string>
+    <string name="profile_ui" translatable="false">Profile UI Selected!</string>
+    <string name="wishlist_ui" translatable="false">Wishlist UI selected!</string>
 
-    <string name="textview_3">TextView 3</string>
-    <string name="textview_2">TextView 2</string>
-    <string name="textview_1">TextView 1</string>
-    <string name="hide_views">Hide Views</string>
-    <string name="show_views">Show Views</string>
+    <string name="textview_3" translatable="false">TextView 3</string>
+    <string name="textview_2" translatable="false">TextView 2</string>
+    <string name="textview_1" translatable="false">TextView 1</string>
+    <string name="hide_views" translatable="false">Hide Views</string>
+    <string name="show_views" translatable="false">Show Views</string>
 
-    <string name="this_is_textview">This is textView.</string>
-    <string name="button">Button</string>
+    <string name="this_is_textview" translatable="false">This is textView.</string>
+    <string name="button" translatable="false">Button</string>
 
-    <string name="textview1_1">[TextView 1]</string>
-    <string name="textview2_2">[TextView 2]</string>
-    <string name="textview3_3">[TextView 3]</string>
-    <string name="textview_4">[TextView 4]</string>
-    <string name="textview_5">[TextView 5]</string>
+    <string name="textview1_1" translatable="false">[TextView 1]</string>
+    <string name="textview2_2" translatable="false">[TextView 2]</string>
+    <string name="textview3_3" translatable="false">[TextView 3]</string>
+    <string name="textview_4" translatable="false">[TextView 4]</string>
+    <string name="textview_5" translatable="false">[TextView 5]</string>
 
-    <string name="saturation">Saturation:</string>
-    <string name="warmth">Warmth:</string>
-    <string name="contrast">Contrast:</string>
-    <string name="crossFade">CrossFade</string>
+    <string name="saturation" translatable="false">Saturation:</string>
+    <string name="warmth" translatable="false">Warmth:</string>
+    <string name="contrast" translatable="false">Contrast:</string>
+    <string name="crossFade" translatable="false">CrossFade</string>
 
-    <string name="open_nav">Open Navigation Drawer</string>
-    <string name="close_nav">Close Navigation Drawer</string>
+    <string name="open_nav" translatable="false">Open Navigation Drawer</string>
+    <string name="close_nav" translatable="false">Close Navigation Drawer</string>
 
-    <string name="app_id">ca-app-pub-2279004909455132~3253217740</string>
-    <string name="banner_ad_unit_id">ca-app-pub-2279004909455132/1145929155</string>
-    <string name="str_google">Google</string>
+    <string name="app_id" translatable="false">ca-app-pub-2279004909455132~3253217740</string>
+    <string name="banner_ad_unit_id" translatable="false">ca-app-pub-2279004909455132/1145929155</string>
+    <string name="str_google" translatable="false">Google</string>
 
-    <string name="enter_your_email">Enter Your Email .....</string>
-    <string name="enter_your_pass">Enter Your Password .....</string>
-    <string name="re_enter_your_pass">Re-enter Your Password .....</string>
-    <string name="type_your_task">Type your task .....</string>
-    <string name="no_pdf_file_selected_yet">No PDF File Selected yet !</string>
+    <string name="enter_your_email" translatable="false">Enter Your Email .....</string>
+    <string name="enter_your_pass" translatable="false">Enter Your Password .....</string>
+    <string name="re_enter_your_pass" translatable="false">Re-enter Your Password .....</string>
+    <string name="type_your_task" translatable="false">Type your task .....</string>
+    <string name="no_pdf_file_selected_yet" translatable="false">No PDF File Selected yet !</string>
 
-    <string name="person_name">Person Name</string>
-    <string name="person_age">Person Age</string>
-    <string name="person_city">Person City</string>
+    <string name="person_name" translatable="false">Person Name</string>
+    <string name="person_age" translatable="false">Person Age</string>
+    <string name="person_city" translatable="false">Person City</string>
     <!-- TODO: Remove or change this placeholder text -->
-    <string name="hello_blank_fragment">Hello blank fragment</string>
-    <string name="welcome_text">Welcome to Celcius Logistics</string>
-    <string name="change_language">Change Language</string>
-    <string name="submit_text">Submit</string>
-    <string name="apple">Apple</string>
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
+    <string name="welcome_text" translatable="false">Welcome to Celcius Logistics</string>
+    <string name="change_language" translatable="false">Change Language</string>
+    <string name="submit_text" translatable="false">Submit</string>
+    <string name="apple" translatable="false">Apple</string>
 
     <string name="english" translatable="false">English</string>
     <string name="hindi" translatable="false">Hindi</string>
     <string name="marathi" translatable="false">Marathi</string>
-    <string name="str_language_desc">Kotlin is a modern, concise, and powerful programming language developed by JetBrains. It is officially supported by Google for Android app development. Kotlin is fully interoperable with Java and helps developers write clean, safe, and efficient code. It supports object-oriented and functional programming.</string>
+    <string name="str_language_desc" translatable="false">Kotlin is a modern, concise, and powerful programming language developed by JetBrains. It is officially supported by Google for Android app development. Kotlin is fully interoperable with Java and helps developers write clean, safe, and efficient code. It supports object-oriented and functional programming.</string>
 
 
 </resources>
