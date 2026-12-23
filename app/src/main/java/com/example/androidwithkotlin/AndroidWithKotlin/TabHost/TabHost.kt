@@ -1,63 +1,58 @@
 package com.example.androidwithkotlin.AndroidWithKotlin.TabHost
 
-import android.app.ActivityGroup
-import android.content.Intent
 import android.os.Bundle
-import android.widget.TabHost
 import android.widget.Toast
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
+import androidx.appcompat.app.AppCompatActivity
+import androidx.fragment.app.Fragment
+import androidx.viewpager2.adapter.FragmentStateAdapter
 import com.example.androidwithkotlin.R
 import com.example.androidwithkotlin.databinding.ActivityTabHostBinding
+import com.google.android.material.tabs.TabLayout
+import com.google.android.material.tabs.TabLayoutMediator
 
-@Suppress("DEPRECATION")
-class TabHost : ActivityGroup() {
+class TabHost : AppCompatActivity() {
 
     private lateinit var binding: ActivityTabHostBinding
 
-    @Deprecated("Deprecated in Java")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityTabHostBinding.inflate(layoutInflater)
-        val view = binding.root
-        setContentView(view)
+        setContentView(binding.root)
 
         setupTabHost()
     }
 
     private fun setupTabHost() {
-        val tabHost = binding.tabHost
-        tabHost.setup(this.localActivityManager)
-        addTab(
-            tabHost,
+        val tabTitles = arrayOf(
             getString(R.string.home),
-            getString(R.string.home),
-            HomeActivity::class.java
-        )
-        addTab(
-            tabHost,
             getString(R.string.recent),
-            getString(R.string.recent),
-            RecentActivity::class.java
+            getString(R.string.profile)
         )
-        addTab(
-            tabHost,
-            getString(R.string.profile),
-            getString(R.string.profile),
-            ProfileActivity::class.java
-        )
-        tabHost.nextFocusUpId = 1
-        tabHost.setOnTabChangedListener { tabId ->
-            Toast.makeText(applicationContext, tabId, Toast.LENGTH_SHORT).show()
 
+        val fragments: List<Fragment> = listOf(
+            HomeFragment(),
+            RecentFragment(),
+            ProfileFragment()
+        )
+
+        binding.viewPager.adapter = object : FragmentStateAdapter(this) {
+            override fun getItemCount(): Int = fragments.size
+            override fun createFragment(position: Int): Fragment = fragments[position]
         }
-    }
 
-    private fun addTab(tabHost: TabHost, name: String, indicator: String, className: Class<*>) {
-        val tabSpec = tabHost.newTabSpec(name)
-        tabSpec.setIndicator(indicator)
-        val intent = Intent(this, className)
-        tabSpec.setContent(intent)
-        tabHost.addTab(tabSpec)
+        TabLayoutMediator(binding.tabLayout, binding.viewPager) { tab, position ->
+            tab.text = tabTitles[position]
+        }.attach()
+
+        binding.tabLayout.addOnTabSelectedListener(object : TabLayout.OnTabSelectedListener {
+            override fun onTabSelected(tab: TabLayout.Tab?) {
+                tab?.text?.let { title ->
+                    Toast.makeText(applicationContext, title, Toast.LENGTH_SHORT).show()
+                }
+            }
+
+            override fun onTabUnselected(tab: TabLayout.Tab?) {}
+            override fun onTabReselected(tab: TabLayout.Tab?) {}
+        })
     }
 }

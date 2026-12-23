@@ -161,11 +161,6 @@
         <activity
             android:name=".AndroidWithKotlin.SurfaceView.SurfaceView"
             android:exported="true">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".AndroidWithKotlin.TextureView.TextureView"
@@ -218,17 +213,14 @@
             android:exported="true" >
         </activity>
         <activity
-            android:name=".AndroidWithKotlin.TabHost.ProfileActivity"
-            android:label="@string/profile" />
-        <activity
-            android:name=".AndroidWithKotlin.TabHost.RecentActivity"
-            android:label="@string/recent" />
-        <activity
-            android:name=".AndroidWithKotlin.TabHost.HomeActivity"
-            android:label="@string/home" />
-        <activity
             android:name=".AndroidWithKotlin.TabHost.TabHost"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.ViewPager.ViewPager"
             android:exported="false" />

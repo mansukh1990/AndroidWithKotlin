@@ -13,8 +13,7 @@ class Switch : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivitySwitchBinding.inflate(layoutInflater)
-        val viw = binding.root
-        setContentView(viw)
+        setContentView(binding.root)
 
         setSwitchChangedListener()
     }
