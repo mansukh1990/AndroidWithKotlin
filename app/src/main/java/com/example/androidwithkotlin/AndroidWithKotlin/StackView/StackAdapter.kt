@@ -9,7 +9,8 @@ import android.widget.ImageView
 import com.example.androidwithkotlin.databinding.ItemBinding
 
 class StackAdapter internal constructor(
-    context: Context, private val nameList: IntArray
+    context: Context,
+    private val nameList: IntArray
 ) : BaseAdapter() {
 
     private val inflater: LayoutInflater = LayoutInflater.from(context)

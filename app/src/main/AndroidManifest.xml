@@ -160,7 +160,13 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.SurfaceView.SurfaceView"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.TextureView.TextureView"
             android:exported="false" />
@@ -192,7 +198,7 @@
         </activity>
         <activity
             android:name=".AndroidWithKotlin.StackView.StackView"
-            android:exported="false" />
+            android:exported="true"></activity>
         <activity
             android:name=".AndroidWithKotlin.TextClock.TextClock"
             android:exported="false" />
@@ -210,11 +216,6 @@
         <activity
             android:name=".AndroidWithKotlin.NumberPicker.NumberPicker"
             android:exported="true" >
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".AndroidWithKotlin.TabHost.ProfileActivity"
@@ -263,11 +264,10 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.RatingBar.RatingBar"
-            android:exported="false" />
+            android:exported="true"></activity>
         <activity
             android:name=".AndroidWithKotlin.DiscreteSeekBar.DiscreteSeekBar"
             android:exported="true" >
-
         </activity>
         <activity
             android:name=".AndroidWithKotlin.SeekBar.SeekBar"

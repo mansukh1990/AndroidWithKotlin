@@ -7,8 +7,8 @@
     android:orientation="vertical"
     tools:context=".AndroidWithKotlin.SurfaceView.SurfaceView">
 
-    <SurfaceView
-        android:id="@+id/surfaceView"
+    <androidx.camera.view.PreviewView
+        android:id="@+id/previewView"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:visibility="gone" />
@@ -18,6 +18,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="32dp"
         android:text="@string/take_photo"
         android:visibility="gone" />
 
@@ -30,6 +31,5 @@
         android:textAlignment="center"
         android:textStyle="bold|italic"
         android:visibility="gone" />
-
 
 </FrameLayout>
