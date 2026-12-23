@@ -32,10 +32,17 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.ImageFilterButton.ImageFilterButton"
-            android:exported="false" />
+            android:exported="true" >
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.ImageFilterView.ImageFilterView"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.Layer.Layer"
             android:exported="false" />
@@ -148,11 +155,6 @@
         <activity
             android:name=".AndroidWithKotlin.GridView.GridView"
             android:exported="true" >
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".AndroidWithKotlin.ExpandableListView.ExpandableListView"
