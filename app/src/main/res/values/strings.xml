@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">AndroidWithKotlin</string>
+    <string name="app_name" translatable="false">AndroidWithKotlin</string>
     <string name="no_internet_connection">No internet connection available</string>
     <string name="radio_button">RadioButton</string>
     <string name="male">Male</string>

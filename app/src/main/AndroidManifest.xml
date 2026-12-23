@@ -149,7 +149,13 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.ExpandableListView.ExpandableListView"
-            android:exported="false" />
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
         <activity
             android:name=".AndroidWithKotlin.TextInputLayout.TextInputLayout"
             android:exported="false" />
@@ -277,7 +283,6 @@
         <activity
             android:name=".AndroidWithKotlin.RadioButton.RadioButton"
             android:exported="true" >
-
         </activity>
         <activity
             android:name=".AndroidWithKotlin.checkbox.CheckBox"
@@ -289,11 +294,6 @@
         <activity
             android:name=".AndroidWithKotlin.edittext.EditText"
             android:exported="true" >
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
         <activity
             android:name=".AndroidWithKotlin.textview.Textview"

@@ -35,7 +35,7 @@ class CustomExpandableListAdapter internal constructor(
         parent: ViewGroup
     ): View {
         var convertView = view
-        val holder: com.example.androidwithkotlin.AndroidWithKotlin.ExpandableListView.CustomExpandableListAdapter.ItemViewHolder
+        val holder: ItemViewHolder
         if (convertView == null) {
             itemBinding = ListItemExpandableListViewBinding.inflate(inflater)
             convertView = itemBinding.root
@@ -43,7 +43,7 @@ class CustomExpandableListAdapter internal constructor(
             holder.label = itemBinding.expandedListItem
             convertView.tag = holder
         } else {
-            holder = convertView.tag as com.example.androidwithkotlin.AndroidWithKotlin.ExpandableListView.CustomExpandableListAdapter.ItemViewHolder
+            holder = convertView.tag as ItemViewHolder
         }
         val expandedListText = getChild(listPosition, expandedListPosition) as String
         holder.label!!.text = expandedListText
