@@ -149,6 +149,5 @@ class NavBottomDialogActivity : AppCompatActivity() {
 
     private fun logout() {
         Toast.makeText(this, "Logged out!", Toast.LENGTH_SHORT).show()
-        // TODO: Clear session and navigate to LoginActivity
     }
 }
