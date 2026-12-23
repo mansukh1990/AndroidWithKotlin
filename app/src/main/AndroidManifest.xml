@@ -40,7 +40,7 @@
             android:name=".AndroidWithKotlin.Layer.Layer"
             android:exported="false" />
         <activity
-            android:name=".AndroidWithKotlin.Flow.Flow"
+            android:name=".AndroidWithKotlin.ConstraintFlow.Flow"
             android:exported="false" />
         <activity
             android:name=".Guideline.Guideline"
