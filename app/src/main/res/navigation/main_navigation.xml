@@ -3,28 +3,21 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main_navigation"
-    app:startDestination="@id/homeFragment">
+    app:startDestination="@id/nav_home">
 
     <fragment
-        android:id="@+id/homeFragment"
-        android:name="com.example.androidwithkotlin.NavigationView.HomeFragment"
-        android:label="fragment_home"
-        tools:layout="@layout/fragment_home" >
-        <action
-            android:id="@+id/action_homeFragment_to_slideShowFragment"
-            app:destination="@id/slideShowFragment" />
-        <action
-            android:id="@+id/action_homeFragment_to_galleryFragment"
-            app:destination="@id/galleryFragment" />
-    </fragment>
+        android:id="@+id/nav_home"
+        android:name="com.example.androidwithkotlin.AndroidWithKotlin.NavigationView.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
     <fragment
-        android:id="@+id/slideShowFragment"
-        android:name="com.example.androidwithkotlin.NavigationView.SlideShowFragment"
-        android:label="fragment_slide_show"
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.androidwithkotlin.AndroidWithKotlin.NavigationView.SlideShowFragment"
+        android:label="SlideShow"
         tools:layout="@layout/fragment_slide_show" />
     <fragment
-        android:id="@+id/galleryFragment"
-        android:name="com.example.androidwithkotlin.NavigationView.GalleryFragment"
-        android:label="fragment_gallery2"
+        android:id="@+id/nav_gallery"
+        android:name="com.example.androidwithkotlin.AndroidWithKotlin.NavigationView.GalleryFragment"
+        android:label="Gallery"
         tools:layout="@layout/fragment_gallery2" />
 </navigation>
