@@ -14,8 +14,7 @@ class ExtendedFloatingActionButton : AppCompatActivity(), View.OnClickListener {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityExtendedFloatingActionButtonBinding.inflate(layoutInflater)
-        val view = binding.root
-        setContentView(view)
+        setContentView( binding.root)
 
         setupFabButtons()
     }
