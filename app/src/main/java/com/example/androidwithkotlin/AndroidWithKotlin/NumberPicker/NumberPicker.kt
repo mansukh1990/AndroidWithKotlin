@@ -12,12 +12,11 @@ class NumberPicker : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         binding = ActivityNumberPickerBinding.inflate(layoutInflater)
-        val view = binding.root
-        setContentView(view)
+        setContentView(binding.root)
 
-        //   setupNumberPicker()
+        setupNumberPicker()
 
-        setupNumberPickerForStringValues()
+        //setupNumberPickerForStringValues()
     }
 
     private fun setupNumberPickerForStringValues() {
