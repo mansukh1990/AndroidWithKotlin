@@ -212,7 +212,7 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.VideoView.VideoView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.ImageView.ImageView"
             android:exported="false" />
@@ -392,9 +392,14 @@
         <activity
             android:name=".AndroidWithKotlin.chart.piechart.PieChartActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize"></activity>
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".AndroidWithKotlin.chart.groupbarchart.GroupBarChartActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+        </activity>
+        <activity
+            android:name=".AndroidWithKotlin.chart.barchart.BarChartActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
