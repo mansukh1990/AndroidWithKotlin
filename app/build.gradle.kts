@@ -129,4 +129,7 @@ dependencies {
     implementation("com.github.blackfizz:eazegraph:1.2.2@aar")
     implementation("com.nineoldandroids:library:2.4.0")
 
+    //Group BarChart
+    implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
+
 }

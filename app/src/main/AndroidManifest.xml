@@ -24,7 +24,7 @@
         tools:targetApi="31">
         <activity
             android:name=".AndroidWithKotlin.NavBottomDialog.NavBottomDialogActivity"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".TimelineActivity"
             android:exported="false" />
@@ -33,10 +33,10 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.ImageFilterButton.ImageFilterButton"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.ImageFilterView.ImageFilterView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.Layer.Layer"
             android:exported="true" />
@@ -54,22 +54,22 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.BottomNavigationView.BottomNavigationView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.NavigationView.NavigationView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.BottomAppBar.BottomAppBar"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.TabLayoutWithAppBarLayoutWithViewPager.TabLayoutWithAppBarLayoutWithViewPager"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.TabLayoutWithViewPager2.TabLayoutWithViewPager2"
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.AppBarLayoutWithViewPager.AppBarLayoutWithViewPager"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".TAndroidWithKotlin.abLayoutWithViewPager.TabLayoutWithViewPager"
             android:exported="false" />
@@ -120,7 +120,7 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.Chip.ChipWithHorizontalScrollView.ChipWithHorizontalScrollView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.Chip.ChipInput.ChipInput"
             android:exported="false" />
@@ -132,7 +132,7 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.ExtendedFloatingActionButton.ExtendedFloatingActionButton"
-            android:exported="true"></activity>
+            android:exported="true" />
 
         <meta-data
             android:name="com.google.android.gms.ads.APPLICATION_ID"
@@ -140,16 +140,16 @@
 
         <activity
             android:name=".AndroidWithKotlin.GridView.GridView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.ExpandableListView.ExpandableListView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.TextInputLayout.TextInputLayout"
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.SurfaceView.SurfaceView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.TextureView.TextureView"
             android:exported="false" />
@@ -167,7 +167,7 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.AdapterViewFlipper.AdapterViewFlipper"
-            android:exported="false"></activity>
+            android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.ViewAnimator.ViewAnimator"
             android:exported="false" />
@@ -176,7 +176,7 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.ImageSwitcher.ImageSwitcher"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.StackView.StackView"
             android:exported="true" />
@@ -185,25 +185,25 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.ChronoMeter.ChronoMeter"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.DatePicker.DatePicker"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.TimePicker.TimePicker"
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.NumberPicker.NumberPicker"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.TabHost.TabHost"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.ViewPager.ViewPager"
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.CalendarView.CalendarView"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.NestedScrollView.NestedScrollView"
             android:exported="false" />
@@ -212,8 +212,7 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.VideoView.VideoView"
-            android:exported="true">
-        </activity>
+            android:exported="true"></activity>
         <activity
             android:name=".AndroidWithKotlin.ImageView.ImageView"
             android:exported="false" />
@@ -223,7 +222,7 @@
         <activity
             android:name=".AndroidWithKotlin.AutoCompleteTextview.AutoCompleteTextview"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize|adjustPan"></activity>
+            android:windowSoftInputMode="adjustResize|adjustPan" />
         <activity
             android:name=".AndroidWithKotlin.Space.Space"
             android:exported="false" />
@@ -235,7 +234,7 @@
             android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.DiscreteSeekBar.DiscreteSeekBar"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.SeekBar.SeekBar"
             android:exported="false" />
@@ -250,19 +249,19 @@
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.CheckedTextview.CheckedTextview"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.RadioButton.RadioButton"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.checkbox.CheckBox"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.ToggleButton.ToggleButton"
             android:exported="false" />
         <activity
             android:name=".AndroidWithKotlin.edittext.EditText"
-            android:exported="true"></activity>
+            android:exported="true" />
         <activity
             android:name=".AndroidWithKotlin.textview.Textview"
             android:exported="false" />
@@ -377,7 +376,7 @@
         <activity
             android:name=".baseModel.ui.activity.BaseMainActivity"
             android:exported="false"
-            android:windowSoftInputMode="adjustResize"></activity>
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".baseModel.ui.activity.OneActivity"
             android:exported="false"
@@ -392,6 +391,10 @@
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".AndroidWithKotlin.chart.piechart.PieChartActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize"></activity>
+        <activity
+            android:name=".AndroidWithKotlin.chart.groupbarchart.GroupBarChartActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
