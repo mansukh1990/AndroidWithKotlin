@@ -125,4 +125,8 @@ dependencies {
 
     implementation("androidx.datastore:datastore-preferences:1.3.0")
 
+    // Chart and graph library
+    implementation("com.github.blackfizz:eazegraph:1.2.2@aar")
+    implementation("com.nineoldandroids:library:2.4.0")
+
 }
