@@ -132,4 +132,7 @@ dependencies {
     //Group BarChart
     implementation("com.github.PhilJay:MPAndroidChart:v3.1.0")
 
+    //line chart
+    implementation("com.jjoe64:graphview:4.2.2")
+
 }

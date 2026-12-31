@@ -396,10 +396,13 @@
         <activity
             android:name=".AndroidWithKotlin.chart.groupbarchart.GroupBarChartActivity"
             android:exported="true"
-            android:windowSoftInputMode="adjustResize">
-        </activity>
+            android:windowSoftInputMode="adjustResize"></activity>
         <activity
             android:name=".AndroidWithKotlin.chart.barchart.BarChartActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize"></activity>
+        <activity
+            android:name=".AndroidWithKotlin.chart.linechart.LineGraphActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
