@@ -40,4 +40,6 @@
     <color name="CPP">#EF5350</color>
     <color name="Java">#29B6F6</color>
 
+    <color name="shimmer_color">#CECFD2</color>
+
 </resources>

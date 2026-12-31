@@ -135,4 +135,7 @@ dependencies {
     //line chart
     implementation("com.jjoe64:graphview:4.2.2")
 
+    //shimmerlayout
+    implementation("com.facebook.shimmer:shimmer:0.5.0")
+
 }
