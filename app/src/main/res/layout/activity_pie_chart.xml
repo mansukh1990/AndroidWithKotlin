@@ -6,7 +6,7 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@color/color_white"
-    tools:context=".AndroidWithKotlin.piechart.PieChartActivity">
+    tools:context=".AndroidWithKotlin.chart.piechart.PieChartActivity">
 
     <!-- Card view for displaying the -->
     <!-- Pie chart and details of pie chart -->

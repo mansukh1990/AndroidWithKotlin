@@ -1,4 +1,4 @@
-package com.example.androidwithkotlin.AndroidWithKotlin.piechart
+package com.example.androidwithkotlin.AndroidWithKotlin.chart.piechart
 
 import android.graphics.Color
 import android.os.Bundle
